@@ -1,6 +1,6 @@
 {
   "name": "hyoo_lupa",
-  "version": "0.0.20261224143736",
+  "version": "0.0.20261225142957",
   "exports": {
     "node": {
       "import": "./node.mjs",
